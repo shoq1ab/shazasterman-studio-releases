@@ -2,6 +2,14 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.5.1] - 2026-12-18
+
+### Changed
+- **Chapter and moment names match the video.** A moment could get a name for something that never happened in it. Each name is now checked against what is said in that moment; if it does not fit, your own words from that moment are used.
+- **Better descriptions.** A video with several matches is described as a session, not as "this match". Repeated sentences and filler such as "wild ride" are gone, and a title no longer joins two different moments.
+- **"My opponent" instead of he or she.** Titles, descriptions, chapters and captions written by the AI no longer guess a gender. Quotes of what you said, and text you type yourself, stay as they are.
+- **Tags as hashtags.** The YouTube text file now has the tags twice: the list for YouTube's Tags box, and as hashtags to copy and paste.
+
 ## [0.5.0] - 2026-12-18
 
 ### New
@@ -77,6 +85,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.5.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.4.0
 [0.3.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.3.0
