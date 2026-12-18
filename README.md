@@ -77,6 +77,7 @@ You check the result and press **Send**, or post the files yourself.
 - **Your own intro** before every YouTube edit.
 - **Free up footage:** after you post an edit, removes the files it no longer needs.
 - **Updates itself:** the app tells you when a new version is out, installs it in one click, and shows what is new.
+- **Keeps its AI models healthy** *(new in 0.4.0)*: every start checks each model against its checksum. **Download and repair** resumes interrupted downloads, and **Remove** frees models this PC doesn't use.
 
 ## Screenshots
 
@@ -91,6 +92,8 @@ You check the result and press **Send**, or post the files yourself.
 | ![The rendered how-to video with its text](screenshots/howto-video.png) | ![The Intro and sounds settings](screenshots/sounds.png) |
 | **Connect your accounts, step by step** | **What's new after each update** |
 | ![The account setup guide with copy buttons](screenshots/accounts-guide.png) | ![The What's new window](screenshots/whats-new.png) |
+| **AI models, checked on every start** | |
+| ![The AI models window: every model ready](screenshots/ai-models.png) | |
 
 ## Install
 

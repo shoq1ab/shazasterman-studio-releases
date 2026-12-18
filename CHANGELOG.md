@@ -2,6 +2,21 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.4.0] - 2026-12-18
+
+### New
+- **AI models are checked every time you open the Studio.** Each model must be complete and match the checksum of the version the app was tested with. The left panel shows the result, and the new **AI models** window opens on its own if something is missing or damaged.
+- **Download and repair in one click.**
+  - Only what's needed is downloaded, and interrupted downloads resume.
+  - Every file is checked against its checksum, and the old version of an updated model is removed.
+  - Free disk space is checked before anything is downloaded.
+- **Check every file** re-reads all models and compares their checksums.
+- **Not used on this PC** lists models of another hardware profile, with **Remove** to free the space.
+
+### Changed
+- An edit no longer starts while a model it needs is missing or damaged. The AI models window opens instead.
+- The speech-to-text model (Whisper) is now checksum-checked too.
+
 ## [0.3.0] - 2026-12-17
 
 ### New
@@ -48,5 +63,6 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.4.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.4.0
 [0.3.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.3.0
 [0.2.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.2.0
