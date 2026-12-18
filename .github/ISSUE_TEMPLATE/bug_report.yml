@@ -1,0 +1,43 @@
+name: Bug report
+description: Something did not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Please do not paste account keys, tokens or passwords.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom of the left panel, for example 0.3.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options: [Install or update, Starting an edit or downloading a VOD, Highlights or playthrough edit, Vertical clips, Thumbnails or covers, How-to video or AI voice, Titles and text, Posting to an account, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Pasted a Twitch VOD link\n2. Chose Highlights\n3. ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and report
+      description: Paste the text of the Log tab, and attach the edit's report.md if there is one.
+      render: text
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card and Windows version
+      placeholder: RTX 4080 16 GB, Windows 11

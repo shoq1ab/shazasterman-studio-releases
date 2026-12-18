@@ -1,0 +1,52 @@
+# Changelog
+
+Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
+
+## [0.3.0] - 2026-12-17
+
+### New
+- **How-to videos.** Choose How-to, drop in a gameplay recording and paste a rough script. The local AI turns it into timed steps with a voice-over that fits each one and keeps to your facts. You check and change the steps, listen to the voice, then render. Dead time is cut, the game sound dips under the voice, and captions, step titles, chapters, text and a thumbnail are made for you.
+- **A local AI voice.** 12 natural English voices (US and UK) run on your PC. Nothing is sent anywhere. Or keep your own recorded voice.
+- **Re-make a thumbnail with a prompt**, on any YouTube thumbnail or clip cover: "darker, lightning behind", "headline 'NO WAY'", "one second later". It is made again from the real frame of the video. **Back to previous** undoes it.
+- **Sound effects in clips:**
+  - a pop with the opening text;
+  - a riser into the peak, and an impact on it;
+  - a whoosh on cuts.
+
+  They are made on your PC, so there is nothing to license. Turn them off per clip in **Edit**, or for all clips in **Intro & sounds**, where you can also add your own effects and music.
+- **Playthrough videos.** The whole session in order, with dead time and slow parts cut, plus chapters.
+- **Your own intro, thumbnail and covers.**
+- **Edit any text.** Every title, description, caption, chapter and tag has an Edit button. You can also ask the local AI for small changes.
+- **VODs from Kick and YouTube** as well as Twitch, with chat replay for all three.
+- **What's new window** after each update.
+
+### Changed
+- A new look that matches the logo.
+
+### Note
+- The update downloads the voice model for how-to videos once (354 MB).
+
+## [0.2.0] - 2026-12-16
+
+### New
+- **Updates in one click.** The app tells you when a new version is out and installs it for you. Your settings, accounts, models and videos are kept.
+- **Cinematic clip covers**, made from each clip's real game frame, with a fact-checked headline.
+- **Opening hooks.** Every clip opens on its peak moment, then rewinds to the build-up.
+- **Free up footage.** Once an edit is posted, free up the disk space it no longer needs.
+- **Easier account setup.** A step-by-step guide for each platform, with copy buttons and smart paste. You can move your keys to another PC with one file.
+
+### Changed
+- **More exciting titles.** Several title ideas per clip; the local AI picks the one people most want to click. Bland filler is rejected, and every number, time and result must match what you said.
+- **Titles in your voice, written for search.** Written in first person, with the game first.
+
+### Fixed
+- YouTube chapters no longer repeat a name.
+- The description is written as sentences.
+- The installer removes old code files when it updates.
+
+## 0.1.0 - 2026-12-16
+
+- The first version. It was not published on this page; run any newer installer over it.
+
+[0.3.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.3.0
+[0.2.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.2.0

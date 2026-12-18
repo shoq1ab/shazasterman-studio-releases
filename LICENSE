@@ -1,0 +1,23 @@
+Shazasterman Studio
+Copyright (c) 2026 Shazasterman. All rights reserved.
+
+You may download, install and use Shazasterman Studio free of charge, for personal and commercial
+content creation. The videos, thumbnails and text you make with it are yours.
+
+You may not, without written permission:
+- copy, modify, decompile or create derivative works of the software, except as the law allows;
+- redistribute, resell, rent or host the software, or bundle it with another product.
+
+The software is provided "as is", without warranty of any kind, express or implied. This includes the
+warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall
+the author be liable for any claim, damages or other liability arising from the software or its use.
+
+Third-party components
+----------------------
+The installer downloads third-party tools and models (for example FFmpeg, llama.cpp, Qwen3, Whisper,
+Kokoro-82M, SDXL-Lightning and BiRefNet) from their official sources. Each keeps its own licence, and
+nothing in this licence limits your rights under it. The list is in README.md and in the app's README
+after install.
+
+You are responsible for having the rights to the videos you edit and to anything you post with the app,
+and for following each platform's terms.
