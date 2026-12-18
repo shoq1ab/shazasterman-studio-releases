@@ -3,7 +3,7 @@
 This guide takes you from a fresh install to your first finished edit.
 
 ## 1. Install
-Download the setup from [Releases](../../../releases/latest) and run it. The [README](../README.md#install) has the details. The setup downloads the tools and AI models for your graphics card, so the first install takes 20-40 minutes.
+Download the setup from [Releases](https://github.com/shoq1ab/shazasterman-studio-releases/releases/latest) and run it. The [README](../README.md#install) has the details. The setup downloads the tools and AI models for your graphics card, so the first install takes 20-40 minutes.
 
 ## 2. Start an edit
 1. Open **Shazasterman Studio** from the desktop.
