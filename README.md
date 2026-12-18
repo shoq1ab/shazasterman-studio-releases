@@ -37,6 +37,12 @@ You check the result and press **Send**, or post the files yourself.
 
 ## Features
 
+### Make it yours *(new in 0.5.0)*
+- **The Editor:** a timeline over your VOD for any edit or clip. Trim to the frame, split, reorder, add any range, and set each clip's framing and caption lines. **Render changes** re-renders only what you edited.
+- **Editing style: Off, Subtle or Punchy:** colour grade, punch-ins, whip pans at chapter starts, pop captions, and on Punchy shake, flash and a slow-motion replay. Every effect is placed from what the edit measured, never at random.
+- **Your outro** (or a simple end card) on YouTube edits, how-to videos and clips.
+- **Choose where videos are saved.**
+
 ### Edits from a stream
 - **A YouTube video (16:9).** Choose one of three styles:
   - **Highlights:** about 10 minutes of the best moments;

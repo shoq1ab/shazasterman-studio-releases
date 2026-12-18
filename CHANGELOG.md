@@ -2,6 +2,20 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.5.0] - 2026-12-18
+
+### New
+- **The Editor.** A timeline over your VOD for any finished edit or clip, with a preview of exactly what will render.
+  - Trim to the frame, split, delete, reorder, and add ranges from the VOD; undo and redo go back 60 steps.
+  - Per-clip framing (follow the action, a fixed crop, wide, or the whole frame) and caption words and timing.
+  - **Render changes** re-renders only what you edited; chapters follow your parts.
+- **Your outro**, for YouTube edits, how-to videos and clips, fitted to each video with matched sound. With no outro video, an optional end card with your channel name.
+- **Editing style: Off, Subtle or Punchy.**
+  - Colour grade, vignette, punch-ins, whip pans and dips at chapter starts, and pop captions with the key word in orange.
+  - Punchy adds shake, a flash and a slow-motion replay of the key moment.
+  - All effects are placed from what the edit measured, never at random.
+  - **Make a sample** previews a style on one part.
+- **Choose where videos are saved.** **Change…** next to *Saved in*; earlier edits stay where they are.
 ## [0.4.0] - 2026-12-18
 
 ### New
@@ -63,6 +77,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.5.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.4.0
 [0.3.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.3.0
 [0.2.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.2.0
