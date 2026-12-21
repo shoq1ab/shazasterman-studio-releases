@@ -2,6 +2,14 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.6.1] - 2026-12-21
+
+### Changed
+- **Sharper thumbnail pictures.** Thumbnails now use a sharp gameplay frame: blurry, smeared, dark, flashed and blocky frames are skipped, and so are menus and result screens. When the moment itself has no clean frame, a clean one from just before is used.
+- **A cleaner, pro layout.** One consistent look for every thumbnail and cover: the fighter on one side, bold words on the other over a soft shade, one highlighted word, nothing tilted, and YouTube's time corner kept clear.
+- **Clip covers from the real frame.** Clip covers now show the real moment by default. The AI "cinematic" look is still an option, but it can redraw poses and numbers.
+- **"My opponent" on thumbnails too.** Thumbnail and cover words no longer say he, she, him or her.
+
 ## [0.6.0] - 2026-12-21
 
 ### Added
@@ -93,6 +101,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.6.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.0
