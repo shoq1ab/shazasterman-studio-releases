@@ -2,6 +2,11 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.6.2] - 2026-12-21
+
+### Fixed
+- **No fake facecam in vertical clips.** On streams without a facecam, a character portrait next to the health bar could be taken for your camera and shown large at the top of Shorts. Portraits in the game's health-bar area are now ignored, so those clips follow the action. A real facecam is still found.
+
 ## [0.6.1] - 2026-12-21
 
 ### Changed
@@ -101,6 +106,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.6.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.2
 [0.6.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.1
