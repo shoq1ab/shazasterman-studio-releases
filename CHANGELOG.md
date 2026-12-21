@@ -2,6 +2,11 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.7.1] - 2026-12-21
+
+### Fixed
+- **Named people stay named.** When a title or chapter is about someone you were watching or talking about, their he or his no longer turns into "my opponent". "Toxic Is Fighting to Get His God Six Back" now reads "Toxic Is Fighting to Get Their God Six Back". The other player in your own matches is still "my opponent".
+
 ## [0.7.0] - 2026-12-21
 
 ### Added
@@ -114,6 +119,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.7.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.1
 [0.7.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.0
 [0.6.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.2
 [0.6.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.1
