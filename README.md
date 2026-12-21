@@ -37,6 +37,11 @@ You check the result and press **Send**, or post the files yourself.
 
 ## Features
 
+### New video types *(new in 0.6.0)*
+- **Topic videos:** talk about a topic (your script read by a local AI voice, or your own recording) over gameplay clips found in your own videos.
+- **Tournament videos:** every match kept whole, from the first round to the result; only the loading, menus and waiting between matches are cut. One chapter per match.
+- **Montages:** gameplay clips cut to your own music, every cut on a beat, for stream openings or a best-plays video.
+
 ### Make it yours *(new in 0.5.0)*
 - **The Editor:** a timeline over your VOD for any edit or clip. Trim to the frame, split, reorder, add any range, and set each clip's framing and caption lines. **Render changes** re-renders only what you edited.
 - **Editing style: Off, Subtle or Punchy:** colour grade, punch-ins, whip pans at chapter starts, pop captions, and on Punchy shake, flash and a slow-motion replay. Every effect is placed from what the edit measured, never at random.

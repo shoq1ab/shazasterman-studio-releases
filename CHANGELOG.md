@@ -2,6 +2,14 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.6.0] - 2026-12-21
+
+### Added
+- **Topic videos.** Talk about a topic over gameplay from your own videos. Give your text (a local AI voice reads it) or your own recording, and add the videos to take clips from. You check every part and clip before rendering, and can swap, trim or choose any moment.
+- **Honest about what matches.** Clips are found by what you said on stream, not by the picture. Each clip says if it is about the topic or just general gameplay, and the Studio tells you when nothing in the footage matches.
+- **Tournament videos.** Every match whole, from its first round to its result, with only the loading, menus and waiting between matches cut. Talk and reactions between matches stay. The matches are found from the fight HUD in the picture, one chapter each, and you check them (and keep any cut stretch) before the long video is rendered.
+- **Montages.** Gameplay clips cut to your own music, for stream openings or a best-plays video. The beats and drops of your track are found on this PC; every cut lands on a beat and the biggest moments go on the drops. Clips come from the game itself, so no commentary is needed. You see the clips on the beat grid and can swap, move or trim them before rendering. A vertical copy for Shorts is optional.
+
 ## [0.5.1] - 2026-12-18
 
 ### Changed
@@ -85,6 +93,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.6.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.4.0
