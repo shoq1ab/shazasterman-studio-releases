@@ -2,6 +2,14 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.7.0] - 2026-12-21
+
+### Added
+- **The Studio looks at the video.** A local vision model now checks frames from each moment for K.O. and PERFECT banners, Rage Arts, Heat, menus and loading screens. Names and chapters can use what is on screen as well as what was said, but a claim that nobody said or saw is still rejected. Thumbnails prefer clear frames with a banner and skip menus and blurred frames. On first start the Studio downloads the model (a few GB) in its model check.
+- **Picks that learn from your edits.** When you keep, trim, rename or remove moments in the Editor, the Studio remembers it. After about 20 such changes it starts moving the kinds of moments you keep higher up. It only changes the order, never adds or drops a moment, and you can reset it under Intro, outro & style, Moment picks.
+- **Step-by-step account setup.** Accounts now has a guided setup with one screen per step, the exact page to open, and a check after each step. The Studio finds the downloaded key file by itself, and when something goes wrong it tells you which step to fix. Each platform shows Connected, Needs sign-in, Needs setup or Token expired, with Test, Reconnect and Disconnect.
+- **Analytics page.** A new Analytics page shows your YouTube channel's views, watch time, average view duration and subscribers, with Shorts and long videos compared. Each upload links back to the edit it came from, and What works shows which kinds of edits, moments, thumbnails and titles do best. It only reads your channel. Press Reconnect on YouTube once and turn on the YouTube Analytics API to see watch time and subscribers per video.
+
 ## [0.6.2] - 2026-12-21
 
 ### Fixed
@@ -106,6 +114,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.7.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.0
 [0.6.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.2
 [0.6.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.0
