@@ -2,6 +2,13 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.7.3] - 2026-12-22
+
+### Fixed
+- **Connect YouTube without a website or domain.** Google's Publish app step can ask for a website on a domain you own, which left people stuck. The guide now uses Google's Personal mode, for apps only you use: nothing to publish and no weekly sign-in. It is 3 steps instead of 5. Google doesn't say whether Personal mode covers YouTube uploads, so press the test at the end of the guide and try one private upload first.
+- **If you were stuck at Publish app.** Open Accounts and start the YouTube guide again from step 1. It makes a new Google project, because the old one can't be switched. Use the Google account that owns your channel. Each person makes their own key.
+- **Clearer TikTok, Instagram and Facebook steps.** The guide now says to keep the TikTok app in Sandbox and the Meta app in Development mode, and not to submit or publish them. TikTok may still ask for a website address when you create the app.
+
 ## [0.7.2] - 2026-12-21
 
 ### Fixed
@@ -124,6 +131,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.7.3]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.3
 [0.7.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.2
 [0.7.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.1
 [0.7.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.0
