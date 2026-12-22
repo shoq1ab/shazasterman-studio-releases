@@ -2,6 +2,11 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.7.2] - 2026-12-21
+
+### Fixed
+- **Named people stay named on covers too.** Thumbnail and cover words are written in capitals, so a name used to look like any other word and his became "my opponent's". The Studio now takes the names from the clip's transcript, so "TOXIC WANTS HIS RANK" reads "TOXIC WANTS THEIR RANK". "I GOT HIM" still reads "I GOT MY OPPONENT".
+
 ## [0.7.1] - 2026-12-21
 
 ### Fixed
@@ -119,6 +124,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.7.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.2
 [0.7.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.1
 [0.7.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.0
 [0.6.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.6.2
