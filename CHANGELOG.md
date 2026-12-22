@@ -2,6 +2,14 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.8.0] - 2026-12-22
+
+### Added
+- **Cut anything in a tournament video.** The Matches page now lists everything in the video, also the talk between matches, which used to stay in without being shown. Every row has a clear button: Cut it, or Keep it to bring it back. Tick Only the matches to cut everything between them at once. To cut part of a match, play to it and press Starts here, Ends here and Cut this part.
+- **Choose how long your video is.** For highlights, pick a Video length in the Drop Zone, from 5 to 60 minutes. The best moments go in first, and it is never padded, so a quiet stream can give less.
+- **Make a finished video shorter.** Open an edit's long video and choose Best 5, 10 or 15 min, or type your own length. You get a new video with its best moments, and the first one stays.
+- **Two videos from one stream.** Split into 2 videos cuts the long video between two moments or two matches, near the middle. Each half gets its own title, description, chapters and thumbnails. The first video and its clips stay.
+
 ## [0.7.3] - 2026-12-22
 
 ### Fixed
@@ -131,6 +139,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.8.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.0
 [0.7.3]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.3
 [0.7.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.2
 [0.7.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.1
