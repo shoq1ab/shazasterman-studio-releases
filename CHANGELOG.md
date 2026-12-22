@@ -2,6 +2,12 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.8.1] - 2026-12-22
+
+### Fixed
+- **K.O. no longer breaks a sentence.** Descriptions and captions could lose half a sentence that had K.O. in it, and keep a piece such as "happen without knowing who won." The dots in K.O. now only end a sentence when a new one follows.
+- **Names and the AI voice around K.O.** "Toxic got the K.O. and he laughed" now keeps Toxic as they, not my opponent. The AI voice no longer pauses in the middle of a sentence after K.O.
+
 ## [0.8.0] - 2026-12-22
 
 ### Added
@@ -139,6 +145,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.8.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.1
 [0.8.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.0
 [0.7.3]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.3
 [0.7.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.2
