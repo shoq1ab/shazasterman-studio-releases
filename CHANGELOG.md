@@ -2,6 +2,12 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.9.1] - 2026-12-23
+
+### Fixed
+- **Long GIFs play to their end.** A GIF you add as a meme used to stop after 3 seconds. A long one now plays to its end, and a short one loops a whole number of times. For a GIF you already added, set its Ends time, or add it again.
+- **The preview shows the GIF in step.** The Editor let a GIF run on its own clock, so it could show another moment than the finished video. It now follows the playhead.
+
 ## [0.9.0] - 2026-12-23
 
 ### Added
@@ -157,6 +163,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.9.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.1
 [0.9.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.0
 [0.8.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.1
 [0.8.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.0
