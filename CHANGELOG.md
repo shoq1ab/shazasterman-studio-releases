@@ -2,6 +2,18 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.9.0] - 2026-12-23
+
+### Added
+- **Zoom in on something.** In the Editor, press + Zoom in and click what you want to see closer. Choose how close, up to 4 times, and when. It glides in and out, or cuts straight in.
+- **Change the colours.** Press + Colours for Vivid, Warm, Cold, Black & white, Dark or Old film, or set your own brightness, contrast, colour and warmth. Use it on one piece, any stretch or the whole video.
+- **Add a meme.** Press + Meme to put in a picture, GIF, video or sound of yours, or big words. Drag it into place and set its size, volume and time. A green-screen background can be removed. No memes come with the app.
+- **See the finished clip while you edit.** For a clip, the Editor now shows the vertical picture next to the VOD, with your zooms, colours and memes in it. Green-screen removal and the automatic effects show after the Render.
+
+### Fixed
+- **A way out of the Editor.** The dark area around a clip's crop box covered the whole Editor, so it looked stuck. It now stays on the picture. Press Done or Esc to leave; your changes are saved as you make them.
+- **Opening a folder can't start a program.** When a program or shortcut had the same name as a folder and sat next to it, Open folder could start that program instead. If the Studio still opens other programs, tell us which one and what you clicked just before.
+
 ## [0.8.1] - 2026-12-22
 
 ### Fixed
@@ -145,6 +157,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.9.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.0
 [0.8.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.1
 [0.8.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.0
 [0.7.3]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.7.3
