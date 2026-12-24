@@ -2,6 +2,12 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.9.2] - 2026-12-23
+
+### Fixed
+- **A full graphics card no longer ends your edit.** When the graphics card had no memory left for the AI model, the edit stopped with an error. The Studio now waits a moment and tries again, then keeps part of the model in normal memory. It is the same model, only slower.
+- **A clear message when nothing fits.** If there is still no room, the Studio says so and what to do: close games, OBS and other programs that use the graphics card, then start the same edit again. It goes on where it stopped.
+
 ## [0.9.1] - 2026-12-23
 
 ### Fixed
@@ -163,6 +169,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.9.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.2
 [0.9.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.1
 [0.9.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.0
 [0.8.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.8.1
