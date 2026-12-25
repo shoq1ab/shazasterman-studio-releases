@@ -2,6 +2,18 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.10.0] - 2026-12-25
+
+### Added
+- **Analytics for all your platforms.** Views, followers gained, likes, comments and shares for YouTube, TikTok, Facebook and Instagram side by side, with views per day and your top posts. It only reads your accounts. Press Show sample data to see it before you connect one.
+- **How far you are from getting paid.** The Monetization tab shows what each platform asks before it pays, how far along you are and your pace, with a link to the platform's own rules.
+- **A calendar of your posts.** See what is public, what is scheduled and which drafts still wait for you, month by month.
+- **Your best posting times.** The Studio works out the time of day your own posts do best, once enough of them show it. It also lists finished clips you haven't sent yet.
+- **TikTok and Instagram numbers.** Open Accounts and tick Read my TikTok numbers or Read my Instagram numbers. Each needs one more permission in your own app and a new sign-in; the steps are shown there. YouTube and Facebook need nothing extra.
+
+### Fixed
+- **Bars show the right length.** In Analytics, the longest bars were cut off at the same length, so different numbers looked equal.
+
 ## [0.9.2] - 2026-12-23
 
 ### Fixed
@@ -169,6 +181,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.10.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.10.0
 [0.9.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.2
 [0.9.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.1
 [0.9.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.0

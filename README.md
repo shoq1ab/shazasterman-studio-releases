@@ -85,6 +85,7 @@ You check the result and press **Send**, or post the files yourself.
 
 ### Posting and housekeeping
 - **One-click posting** to YouTube, TikTok (drafts), Instagram Reels and Facebook Reels, only when you press **Send**. A step-by-step guide connects each account.
+- **Analytics** for YouTube, TikTok, Instagram and Facebook side by side: views per day, top posts, a posting calendar, your best posting times, and how far you are from each platform's monetization.
 - **Your own intro** before every YouTube edit.
 - **Free up footage:** after you post an edit, removes the files it no longer needs.
 - **Updates itself:** the app tells you when a new version is out, installs it in one click, and shows what is new.
