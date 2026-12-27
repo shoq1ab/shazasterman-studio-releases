@@ -6,11 +6,10 @@
 
 **A free Windows app that turns a long Twitch, Kick or YouTube stream into a YouTube highlight video, vertical clips for Shorts, TikTok and Reels, thumbnails and SEO text. The AI runs on your own PC.**
 
-[![Latest release](https://img.shields.io/github/v/release/shoq1ab/shazasterman-studio-releases?style=for-the-badge&label=Download&color=2f7dff)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/shoq1ab/shazasterman-studio-releases/total?style=for-the-badge&color=0b3fc0)](../../releases)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0a1120?style=for-the-badge&logo=windows&logoColor=white)
-![Price: free](https://img.shields.io/badge/Price-Free-0a1120?style=for-the-badge)
-![AI: 100% local](https://img.shields.io/badge/AI-100%25%20local-0a1120?style=for-the-badge)
+[![Download the latest version](images/badge-download.svg)](../../releases/latest)
+![Windows 10 and 11](images/badge-windows.svg)
+![Free](images/badge-free.svg)
+![100% local AI](images/badge-local.svg)
 
 [**Download**](../../releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Getting started](docs/getting-started.md) · [How-to videos](docs/how-to-videos.md) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
