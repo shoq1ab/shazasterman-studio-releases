@@ -1,6 +1,6 @@
 # Privacy
 
-Shazasterman Studio runs on your own PC. It has no account of its own and no telemetry: nothing about how you use it is sent to us.
+Shazasterman Studio runs on your own PC. It has no account of its own and no telemetry: nothing about how you use it is sent to us, unless you turn on problem reports yourself (last row of the table).
 
 ## What stays on your PC
 - **Your VODs and recordings:** they are read, never modified.
@@ -19,5 +19,6 @@ Shazasterman Studio runs on your own PC. It has no account of its own and no tel
 | You press **Send** | The platform you chose (YouTube, TikTok, Instagram or Facebook) | To upload that one video to your own account |
 | You connect an account | The platform you chose | To sign you in and check that uploads will work |
 | About every 6 hours while the app is open, and when you press **Refresh** on the Analytics page, once an account is connected | The platforms you connected | To read your own posts' numbers. Nothing is posted or changed there |
+| Only after you entered a reporting code in **Feedback**: when something goes wrong, when you send feedback, and about every 30 minutes for answers | A private GitHub repository of the developer | To send the error, its logs, the app's version and settings and your PC's parts. Keys, sign-ins, account names, e-mail addresses and the Windows user name are taken out first. The names and links of your videos, and text the app wrote for them, can be in the logs. Others who test the app with a code could open the reports too. Turn it off in **Feedback** at any time |
 
 Nothing else is sent anywhere. Posting happens only when you press **Send**, and only to accounts you connected yourself.
