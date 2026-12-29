@@ -2,6 +2,12 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.11.1] - 2026-12-29
+
+### Fixed
+- **A missing VOD is downloaded again.** If the VOD the app downloaded for an edit is no longer on your PC, starting the edit again from its link now downloads it once more and carries on. Before, the edit stopped with a long ffmpeg error. If the VOD is gone from the site too, the app says so plainly.
+- **Playthroughs of VODs without chat.** A playthrough of a video without a chat replay always stopped with an error. It now works.
+
 ## [0.11.0] - 2026-12-28
 
 ### Added
@@ -192,6 +198,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.11.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.1
 [0.11.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.0
 [0.10.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.10.0
 [0.9.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.9.2
