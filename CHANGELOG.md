@@ -2,6 +2,15 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.12.0] - 2026-12-31
+
+### Added
+- **Connect Twitch (new, please try it).** Twitch shows VODs in more than 1080p, and subscriber-only VODs, only to viewers who are signed in. Under Accounts, press Connect Twitch and sign in on Twitch's own page; the app then downloads those VODs from their link. It is optional and not yet proven on a 1440p VOD, so tell us with Feedback if it works for you. Test shows whether the sign-in works, and Disconnect deletes it from your PC.
+- **Every step to connect your accounts.** The guides for YouTube, TikTok, and Facebook & Instagram now go step by step from the very beginning. Names, addresses and permissions are there to copy, and the app makes the icon file that TikTok and Meta ask for.
+
+### Fixed
+- **Facebook and Instagram posts only you could see.** The old guide said to keep your Meta app in Development mode. Meta shows posts from such an app only to you. Connected already? Open the guide under Accounts and do its last step, Publish the app.
+
 ## [0.11.2] - 2026-12-31
 
 ### Added
@@ -208,6 +217,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.12.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.12.0
 [0.11.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.2
 [0.11.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.1
 [0.11.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.0
