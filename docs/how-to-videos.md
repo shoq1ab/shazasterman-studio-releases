@@ -2,6 +2,8 @@
 
 A how-to video teaches one thing: a combo, a punish, a route, a setting. You bring the gameplay and a rough idea of what to say. Shazasterman Studio writes a voice-over that fits your recording, cuts the dead time and renders a finished video.
 
+*The pictures on this page show the older look of the app; the steps are the same.*
+
 ![The drafted steps with timing, narration and a Listen button](../screenshots/howto-script.png)
 
 ## 1. Record the gameplay

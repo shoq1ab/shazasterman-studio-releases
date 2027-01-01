@@ -2,6 +2,22 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.13.0] - 2027-01-01
+
+### Added
+- **A new window.** Everything is now a page in the menu on the left: Home, Edits, Posting plan, Comments, Analytics, Intro and style, Accounts and Settings. Home shows your newest edit and what is waiting for you. "Intro, outro & style" is now called Intro and style. While the app starts you see its logo.
+- **Check your clips one by one.** Each clip plays large and you press Keep or Skip (or the K and S keys). A skipped clip is not deleted: it only stays out of the posting plan, and you can change your mind.
+- **Manage your edits.** Search, filter and sort your edits, and rename or delete them with the … button. Deleted edits wait in a list at the bottom of the Edits page, where you can restore them or delete them for good.
+- **Posting plan (new, please try it).** Press Add to posting plan in an edit, and the app suggests a day and time for every video and clip. You change what you like and confirm the list; nothing goes out before that. YouTube and Facebook get the file at once and publish it at its time. For Instagram the app must be open at that time. TikTok gets a draft that you post in its app.
+- **Comments (new, please try it).** The comments on your YouTube videos, Instagram Reels and Facebook Page in one list, with reply ideas written on your PC. Nothing is sent until you press Send. Turn it on for each platform under Accounts; it needs one more permission there.
+- **Label videos as made or changed with AI.** A switch next to each video and clip sets the platform's AI label when you post. It is off unless you turn it on.
+
+### Fixed
+- **Why a video has no intro.** A video without your intro did not say why. Now it does, next to the video: no intro chosen, its file is gone, or switched off for this video. Add it now puts your intro in.
+- **An error when opening the Editor again.** Leaving the Editor before it had loaded and coming back could show an error and an empty panel. That no longer happens.
+
+The posting plan, comments and the AI label were tested with stand-ins, not yet with real accounts. Tell us with **Feedback** how they work for you.
+
 ## [0.12.0] - 2026-12-31
 
 ### Added
@@ -217,6 +233,7 @@ Every version of Shazasterman Studio, newest first. The app shows these notes in
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.13.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.13.0
 [0.12.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.12.0
 [0.11.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.2
 [0.11.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.11.1

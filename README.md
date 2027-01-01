@@ -83,7 +83,11 @@ You check the result and press **Send**, or post the files yourself.
 - **Edit any text**, by hand or by asking the local AI for a small change.
 
 ### Posting and housekeeping
-- **One-click posting** to YouTube, TikTok (drafts), Instagram Reels and Facebook Reels, only when you press **Send**. A step-by-step guide connects each account.
+- **One-click posting** to YouTube, TikTok (drafts), Instagram Reels and Facebook Reels, only when you say so. A step-by-step guide connects each account.
+- **Check your clips one by one** *(new in 0.13.0)*: each clip plays large, and you press Keep or Skip.
+- **Posting plan** *(new in 0.13.0)*: a day and time for every video and clip on every platform. Nothing goes out before you confirm the list.
+- **Comments** *(new in 0.13.0)* from YouTube, Instagram and Facebook in one list, with reply ideas from the local AI. You press Send.
+- **Manage your edits** *(new in 0.13.0)*: search, rename, delete and restore.
 - **Analytics** for YouTube, TikTok, Instagram and Facebook side by side: views per day, top posts, a posting calendar, your best posting times, and how far you are from each platform's monetization.
 - **Your own intro** before every YouTube edit.
 - **Free up footage:** after you post an edit, removes the files it no longer needs.
@@ -92,23 +96,32 @@ You check the result and press **Send**, or post the files yourself.
 
 ## Screenshots
 
-| A finished edit with its vertical clips | The YouTube edit with titles and chapters |
+The edit was made with this app from 20 minutes of a Tekken 8 stream; the players' names are blurred. The accounts, comments and numbers are made-up samples.
+
+**Clip covers from a stream**
+
+![Clip covers made from the real game frames](screenshots/covers.jpg)
+
+| | |
 |---|---|
-| ![A finished Tekken 8 edit with its vertical clips](screenshots/studio-clips.png) | ![The YouTube edit: player, title options, description and chapters](screenshots/studio-youtube.png) |
-| **Clip covers in the "Cinematic Impact" style** | **Clip details and ready-to-post captions** |
-| ![Cinematic clip covers made from the real game frames](screenshots/covers.jpg) | ![A vertical clip with its title, opening hook and per-platform captions](screenshots/studio-clip-text.png) |
-| **How-to: your recording and a rough script** | **How-to: steps and voice-over to check** |
-| ![Choosing How-to and pasting a rough script](screenshots/howto-start.png) | ![The drafted steps with timing, narration and a Listen button](screenshots/howto-script.png) |
-| **How-to: the finished video** | **Sound effects and your own music** |
-| ![The rendered how-to video with its text](screenshots/howto-video.png) | ![The Intro and sounds settings](screenshots/sounds.png) |
-| **Connect your accounts, step by step** | **What's new after each update** |
-| ![The account setup guide with copy buttons](screenshots/accounts-guide.png) | ![The What's new window](screenshots/whats-new.png) |
-| **AI models, checked on every start** | |
-| ![The AI models window: every model ready](screenshots/ai-models.png) | |
+| **Home: what is waiting for you** | **Check your clips one by one** |
+| ![Home with the newest edit and what to do next](screenshots/home.png) | ![A clip playing large between Skip and Keep](screenshots/check-clips.png) |
+| **A finished edit with its clips** | **The YouTube video and its text** |
+| ![A finished edit with its five vertical clips](screenshots/clips.png) | ![The YouTube edit with its thumbnail and tools](screenshots/youtube-edit.png) |
+| **The Editor** | **The posting plan** |
+| ![The Editor: preview, timeline and tools](screenshots/editor.png) | ![The posting plan with a day and time for every video and clip](screenshots/posting-plan.png) |
+| **Comments from every platform** | **Manage your edits** |
+| ![Sample comments with reply ideas](screenshots/comments.png) | ![The Edits page with rename, open folder, free up and delete](screenshots/edits.png) |
+| **Analytics: all platforms side by side** | **How far from getting paid** |
+| ![The Analytics overview with sample numbers](screenshots/analytics.png) | ![The Monetization tab with sample numbers](screenshots/monetization.png) |
+| **The posting calendar** | **Connect your accounts** |
+| ![The posting calendar with sample posts](screenshots/calendar.png) | ![The Accounts page with sample accounts](screenshots/accounts.png) |
+| **Start an edit** | **How-to: steps and voice-over to check (older look)** |
+| ![The New edit page with the kinds of video](screenshots/new-edit.png) | ![The drafted steps with timing, narration and a Listen button](screenshots/howto-script.png) |
 
 ## Install
 
-1. Download **`Shazasterman-Studio-Setup-<version>.exe`** from [Releases](../../releases/latest). It is under 1 MB.
+1. Download **`Shazasterman-Studio-Setup-<version>.exe`** from [Releases](../../releases/latest). It is only a few MB; the setup downloads the rest.
 2. Double-click it. You don't need administrator rights.
 
    Windows SmartScreen may say "unknown publisher", because the installer is not code-signed. Choose **More info**, then **Run anyway**.
@@ -140,7 +153,7 @@ The app checks this page once a day. When a new version is out, a button appears
 Yes. There is no subscription, no paid API and no watermark. The AI models are open models that run on your own hardware.
 
 **Does it upload my videos anywhere?**<br>
-Only when you press **Send** in the Accounts area, and only to your own YouTube, TikTok, Instagram or Facebook account. See [PRIVACY.md](PRIVACY.md).
+Only when you press **Send** or confirm the list in the Posting plan, and only to your own YouTube, TikTok, Instagram or Facebook account. See [PRIVACY.md](PRIVACY.md).
 
 **How long does an edit take?**<br>
 About an hour for a 4-hour stream on a 16 GB NVIDIA GPU. Smaller GPUs and CPU-only PCs take longer.
