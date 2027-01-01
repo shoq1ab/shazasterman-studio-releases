@@ -44,7 +44,7 @@ You can post in three ways:
 - **With a plan:** press **Add to posting plan**. The app suggests a day and time for every video and clip. Change what you like, then confirm the list. YouTube and Facebook publish on their own, also with your PC off. Keep the app open for Instagram and TikTok.
 
 ## 5. Free up space
-After you post, choose **Free up footage** from the **…** menu of the edit to remove the working files and footage the edit no longer needs.
+After you post, choose **Free up footage** from the **…** menu of the edit to remove the working files and footage the edit no longer needs. Tick **Other finished videos** for videos you uploaded yourself, and **Downloaded VOD** for the stream itself, usually the largest file.
 
 ## Make it yours
 - **Intro and style** adds an intro animation before every YouTube edit, turns the clip sound effects on or off, and adds your own effects and music.
