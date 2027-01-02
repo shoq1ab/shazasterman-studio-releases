@@ -42,6 +42,7 @@ You check the result and press **Send**, or post the files yourself.
 - **Montages:** gameplay clips cut to your own music, every cut on a beat, for stream openings or a best-plays video.
 
 ### Make it yours *(new in 0.5.0)*
+- **Tell the AI what to change:** type what you want in your own words, such as "cut the first 5 seconds and zoom in on the knockout". The AI on your PC suggests the changes, you tick what you like.
 - **The Editor:** a timeline over your VOD for any edit or clip. Trim to the frame, split, reorder, add any range, and set each clip's framing and caption lines. **Render changes** re-renders only what you edited.
 - **Editing style: Off, Subtle or Punchy:** colour grade, punch-ins, whip pans at chapter starts, pop captions, and on Punchy shake, flash and a slow-motion replay. Every effect is placed from what the edit measured, never at random.
 - **Your outro** (or a simple end card) on YouTube edits, how-to videos and clips.
