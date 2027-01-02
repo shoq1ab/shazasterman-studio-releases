@@ -2,6 +2,11 @@
 
 Every version of Shazasterman Studio, newest first. The app shows these notes in its **What's new** window after an update.
 
+## [0.13.2] - 2027-01-01
+
+### Added
+- **Edit a clip with one click.** Every clip card has an Edit button that opens that clip in the Editor. Done brings you back to your clips.
+
 ## [0.13.1] - 2027-01-01
 
 ### Fixed
@@ -241,6 +246,7 @@ The posting plan, comments and the AI label were tested with stand-ins, not yet 
 
 - The first version. It was not published on this page; run any newer installer over it.
 
+[0.13.2]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.13.2
 [0.13.1]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.13.1
 [0.13.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.13.0
 [0.12.0]: https://github.com/shoq1ab/shazasterman-studio-releases/releases/tag/v0.12.0
